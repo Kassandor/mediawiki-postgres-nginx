@@ -19,7 +19,7 @@ services:
         condition: service_healthy
     volumes:
       # После первоначальной настройки положить файл в корень проекта, раскоментить, рестартануть
-      #- ./LocalSettings.php:/var/www/html/LocalSettings.php
+      #- ./LocalSettings.php:/var/www/html/LocalSettings.php:ro
       - wikidata:/var/www/html
 
     healthcheck:
