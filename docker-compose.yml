@@ -35,10 +35,8 @@ services:
       - mediawiki-net
     image: postgres:17-alpine
     restart: on-failure
-    environment:
-      POSTGRES_DB: mediawiki
-      POSTGRES_USER: mediawiki
-      POSTGRES_PASSWORD: password
+    env_file:
+      - .env
     volumes:
       - pgdata:/var/lib/postgresql/data/
 
