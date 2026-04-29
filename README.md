@@ -4,8 +4,6 @@ This project provides a Docker-based MediaWiki stack with PostgreSQL and NGINX.
 
 MediaWiki, PostgreSQL, NGINX, Docker Compose stack.
 
----
-
 ## 0. Prepare environment
 
 Read `env-example.txt` and create your `.env` file in the project root:
@@ -15,8 +13,6 @@ cp env-example .env
 ```
 
 Fill required variables before starting containers.
-
----
 
 ## INSTALLATION GUIDE FOR HUMAN!
 
